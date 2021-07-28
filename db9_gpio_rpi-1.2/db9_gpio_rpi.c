@@ -81,7 +81,21 @@ static u32 db9_bcm_model;
 #endif
 
 enum pad_gpios {
-	PORT1_PIN1_GPIO = 4,
+	PORT1_PIN1_GPIO = 17, //bmc64
+	PORT1_PIN2_GPIO = 18, //bmc64
+	PORT1_PIN3_GPIO = 27, //bmc64
+	PORT1_PIN4_GPIO = 22, //bmc64
+	PORT1_PIN5_GPIO = 23, //bmc64
+	PORT1_PIN6_GPIO = 11,
+	PORT1_PIN7_GPIO = 14,
+	PORT2_PIN1_GPIO = 5, //bmc64
+	PORT2_PIN2_GPIO = 6, //bmc64
+	PORT2_PIN3_GPIO = 12, //bmc64
+	PORT2_PIN4_GPIO = 13, //bmc64
+	PORT2_PIN5_GPIO = 19, //bmc64
+	PORT2_PIN6_GPIO = 24,
+	PORT2_PIN7_GPIO = 25
+	/*PORT1_PIN1_GPIO = 4,
 	PORT1_PIN2_GPIO = 7,
 	PORT1_PIN3_GPIO = 8,
 	PORT1_PIN4_GPIO = 9,
@@ -94,7 +108,7 @@ enum pad_gpios {
 	PORT2_PIN4_GPIO = 22,
 	PORT2_PIN5_GPIO = 23,
 	PORT2_PIN6_GPIO = 24,
-	PORT2_PIN7_GPIO = 25
+	PORT2_PIN7_GPIO = 25*/
 };
 
 /* Port gpio IDs */
